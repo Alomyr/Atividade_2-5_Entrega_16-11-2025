@@ -1,4 +1,5 @@
-public class Main {
+//TODO: colocar o projeto como publico
+public class main {
     public static void main(String[] args) {
         // Escolha qual fila usar:
         // Fila<Cliente> fila = new FilaLinkedList<>();
