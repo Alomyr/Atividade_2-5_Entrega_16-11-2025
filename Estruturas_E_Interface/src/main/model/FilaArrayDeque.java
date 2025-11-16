@@ -1,5 +1,6 @@
 package Estruturas_E_Interface.model;
 
+import Estruturas_E_Interface.service.Fila;
 import java.util.ArrayDeque;
 import java.util.Queue;
 

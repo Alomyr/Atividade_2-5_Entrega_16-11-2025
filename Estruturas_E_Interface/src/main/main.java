@@ -1,5 +1,10 @@
 package Estruturas_E_Interface;
 
+import Estruturas_E_Interface.model.Cliente;
+import Estruturas_E_Interface.model.FilaArrayDeque;
+import Estruturas_E_Interface.model.FilaLinkedList;
+import Estruturas_E_Interface.service.Fila;
+
 public class main {
     public static void main(String[] args) {
     // Escolha qual fila usar:
