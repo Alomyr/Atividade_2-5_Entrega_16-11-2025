@@ -6,7 +6,7 @@ import Estruturas_E_Interface.model.FilaLinkedList;
 import Estruturas_E_Interface.service.Fila;
 
 public class main {
-    public static void main(String[] args) {
+    public static void Main(String[] args) {
     // Escolha qual fila usar:
         // Fila<Cliente> fila = new FilaLinkedList<>();
         Fila<Cliente> fila = new FilaArrayDeque<>();
