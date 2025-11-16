@@ -1,3 +1,5 @@
+package Estruturas_E_Interface.model;
+
 public class Cliente {
     private String nome;
     private String senha;

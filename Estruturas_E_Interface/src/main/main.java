@@ -1,4 +1,5 @@
-//TODO: colocar o projeto como publico
+package Estruturas_E_Interface;
+
 public class main {
     public static void main(String[] args) {
         // Escolha qual fila usar:

@@ -1,3 +1,5 @@
+package Estruturas_E_Interface.model;
+
 import java.util.LinkedList;
 import java.util.Queue;
 
